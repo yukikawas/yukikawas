@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/yukikawas/yukikawas.github.io/master/src/assets/yukikawa_fursona.PNG" width="200" alt="雪川的拟兽形象" />
+  <img src="https://raw.githubusercontent.com/yukikawas/yukikawas.github.io/master/src/assets/yukikawa_fursona.jpg" width="200" alt="雪川的拟兽形象" />
 
   <h1>雪川 Yukikawa</h1>
 

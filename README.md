@@ -17,9 +17,8 @@
 - [Height-calculator](https://github.com/yukikawas/Height-calculator)：输入身高，算出你的身高（草）。
 - [3DLotteryBB](https://github.com/yukikawas/3DLotteryBB)：在 onthedesk/3DLottery 基础上改的年会抽奖程序，加了点黑暗的调试功能。
 
-都是自己用得上才写的，能跑就行。
 
-博客在 [yukikawas.github.io](https://yukikawas.github.io/)，想起来才更新，有 [RSS](https://yukikawas.github.io/rss.xml)。
+Blog:  [yukikawas.github.io](https://yukikawas.github.io/) [RSS](https://yukikawas.github.io/rss.xml)。
 
 [Steam](https://steamcommunity.com/id/furry-yuki) · [E-mail](mailto:bi4lne@icloud.com)
 
